@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#101412" />
+  <meta name="description" content="Личное портфолио — достижения, интересы и проекты." />
+  <title>Портфолио — личная визитка</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-grain" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="На главную">
+      <span class="brand-mark">P.</span>
+      <span class="brand-name">Личное портфолио</span>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav">
+      <span></span><span></span>
+    </button>
+
+    <nav class="nav" id="main-nav" aria-label="Главная навигация">
+      <a href="#about">Обо мне</a>
+      <a href="#achievements">Достижения</a>
+      <a href="#interests">Интересы</a>
+      <a class="nav-contact" href="#contacts">Связаться <span aria-hidden="true">↗</span></a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Переключить тему" title="Переключить тему">
+      <span class="theme-icon" aria-hidden="true">◐</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> ПОРТФОЛИО <span class="eyebrow-line"></span> 2026</div>
+        <h1 id="hero-title">Привет,<br />я <span class="accent-text">Твоё имя</span><span class="period">.</span></h1>
+        <p class="hero-lead">Любознательный человек, который учится новому, пробует себя в разных направлениях и превращает интерес в результат.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#achievements">Мои достижения <span aria-hidden="true">↘</span></a>
+          <a class="text-link" href="#about">Познакомиться <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="hero-note"><span class="note-icon">✳</span> Каждый результат — это начало следующего шага.</div>
+      </div>
+
+      <div class="hero-art" aria-label="Декоративная композиция">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="orbit-center">
+          <span class="orbit-kicker">MY<br />JOURNEY</span>
+          <span class="orbit-symbol">✳</span>
+          <span class="orbit-caption">учусь · создаю · расту</span>
+        </div>
+        <div class="floating-card card-top"><span class="mini-label">МОЙ ПРИНЦИП</span><strong>Делать<br />лучше.</strong></div>
+        <div class="floating-card card-bottom"><span class="mini-number">01</span><span>подтверждённое<br />достижение</span></div>
+        <span class="spark spark-a">✳</span><span class="spark spark-b">+</span><span class="spark spark-c">✦</span>
+      </div>
+      <div class="hero-scroll"><span></span> ЛИСТАЙ ВНИЗ</div>
+    </section>
+
+    <section class="about section-wrap section-block" id="about">
+      <div class="section-heading">
+        <span class="section-index">01 / ОБО МНЕ</span>
+        <h2>Немного <span class="muted-heading">контекста.</span></h2>
+      </div>
+      <div class="about-grid">
+        <p class="about-statement">Я верю, что развитие складывается из <em>любопытства, практики и смелости</em> пробовать.</p>
+        <div class="about-details">
+          <p>Это моя цифровая визитка — место, где собраны мои результаты, интересы и проекты. Здесь будет постепенно появляться всё, чем я горжусь и что создаю.</p>
+          <p class="edit-hint"><span>✎</span> Добавь сюда пару предложений о себе: где учишься, что тебе интересно и к чему стремишься.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="achievements section-block" id="achievements">
+      <div class="section-wrap">
+        <div class="section-heading achievement-heading">
+          <span class="section-index">02 / МОИ РЕЗУЛЬТАТЫ</span>
+          <h2>Маленькие и большие<br /><span class="muted-heading">победы.</span></h2>
+          <p class="section-intro">Каждое достижение — подтверждение того, что усилия приносят результат.</p>
+        </div>
+
+        <article class="achievement-card">
+          <div class="achievement-number">01</div>
+          <div class="achievement-main">
+            <div class="achievement-meta"><span class="achievement-tag">УЧЁБА</span><span>9-й класс</span></div>
+            <h3>1-е место по черчению</h3>
+            <p>Занял первое место по черчению в 9-м классе.</p>
+            <span class="achievement-footnote">Первое подтверждённое достижение в портфолио</span>
+          </div>
+          <div class="achievement-trophy" aria-hidden="true">✳</div>
+        </article>
+
+        <div class="more-achievements">
+          <div class="more-icon">＋</div>
+          <div>
+            <strong>Здесь появятся следующие победы</strong>
+            <p>Добавь сюда олимпиады, конкурсы, сертификаты, личные проекты или другие результаты.</p>
+          </div>
+          <span class="more-label">В ПРОЦЕССЕ</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="interests section-wrap section-block" id="interests">
+      <div class="section-heading">
+        <span class="section-index">03 / МОИ ИНТЕРЕСЫ</span>
+        <h2>То, что меня <span class="muted-heading">двигает.</span></h2>
+      </div>
+      <div class="interest-panel">
+        <div class="interest-copy">
+          <span class="mini-label">СЛЕДУЮЩАЯ ГЛАВА</span>
+          <h3>Потенциал<br />любит действие.</h3>
+          <p>Напиши здесь о направлениях, которые тебе интересны, навыках, которые развиваешь, и целях, к которым идёшь.</p>
+        </div>
+        <div class="interest-list">
+          <div class="interest-row"><span>01</span><strong>Мои навыки</strong><span class="interest-placeholder">Добавить</span></div>
+          <div class="interest-row"><span>02</span><strong>Мои проекты</strong><span class="interest-placeholder">Добавить</span></div>
+          <div class="interest-row"><span>03</span><strong>Мои цели</strong><span class="interest-placeholder">Добавить</span></div>
+          <div class="interest-row"><span>04</span><strong>Мои увлечения</strong><span class="interest-placeholder">Добавить</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contacts">
+      <div class="section-wrap contact-inner">
+        <span class="section-index">04 / КОНТАКТЫ</span>
+        <h2>Есть идея?<br /><span>Давай обсудим.</span></h2>
+        <p>Добавь удобный способ связи — и будем на связи.</p>
+        <a class="button button-light" href="mailto:yourmail@example.com">Написать мне <span aria-hidden="true">↗</span></a>
+        <div class="contact-edit-note">Перед публикацией замени yourmail@example.com на свою почту.</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer section-wrap">
+    <a class="brand footer-brand" href="#top"><span class="brand-mark">P.</span><span class="brand-name">Личное портфолио</span></a>
+    <span>Создано с интересом к тому, что впереди.</span>
+    <span>© <span id="year"></span></span>
+  </footer>
+</body>
+</html>
